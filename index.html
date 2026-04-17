@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcos Editor | Edição de Vídeos Profissional</title>
+  <meta
+    name="description"
+    content="Transformo vídeos comuns em conteúdos profissionais para redes sociais, negócios e criadores. Fale com Marcos Editor pelo WhatsApp."
+  />
+  <meta name="theme-color" content="#0D0D0D" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo">MARCOS<span>EDITOR</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+        <li><a href="#contato" class="nav-btn">Orçamento</a></li>
+      </ul>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#servicos" onclick="closeMenu()">Serviços</a>
+      <a href="#beneficios" onclick="closeMenu()">Benefícios</a>
+      <a href="#sobre" onclick="closeMenu()">Sobre</a>
+      <a href="#faq" onclick="closeMenu()">Dúvidas</a>
+      <a href="#contato" onclick="closeMenu()">Orçamento</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge reveal">✦ Editor de Vídeos</div>
+
+      <h1 class="hero-title reveal">
+        TRANSFORMO VÍDEOS COMUNS EM CONTEÚDO <span>PROFISSIONAL</span>
+      </h1>
+
+      <p class="hero-subtitle reveal">
+        Edição de vídeos para criadores, negócios e marcas que querem mais impacto,
+        mais presença e uma imagem muito mais profissional nas redes sociais.
+      </p>
+
+      <div class="hero-buttons reveal">
+        <button class="btn btn-primary" onclick="falarWhatsApp()">
+          Quero um orçamento
+        </button>
+
+        <a href="#servicos" class="btn btn-secondary">
+          Ver serviços
+        </a>
+      </div>
+
+      <div class="hero-infos reveal">
+        <div class="hero-info-box">
+          <strong>Edição profissional</strong>
+          <span>Visual moderno e estratégico</span>
+        </div>
+        <div class="hero-info-box">
+          <strong>Atendimento direto</strong>
+          <span>Sem enrolação e sem complicação</span>
+        </div>
+        <div class="hero-info-box">
+          <strong>Foco em resultado</strong>
+          <span>Vídeos mais fortes para sua presença</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Serviços</span>
+        <h2>O que eu posso editar para você</h2>
+        <p>
+          Trabalho com edições que deixam seu conteúdo mais forte, mais bonito
+          e com aparência de alto nível.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">01</div>
+          <h3>Vídeos para Instagram</h3>
+          <p>
+            Reels, vídeos curtos e conteúdos pensados para chamar atenção
+            logo nos primeiros segundos.
+          </p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">02</div>
+          <h3>Vídeos para negócios</h3>
+          <p>
+            Conteúdos mais profissionais para apresentar seu serviço,
+            produto ou marca com mais autoridade.
+          </p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">03</div>
+          <h3>Vídeos para criadores</h3>
+          <p>
+            Edição para quem quer crescer nas redes sociais com vídeos
+            mais organizados, mais dinâmicos e mais profissionais.
+          </p>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">04</div>
+          <h3>Edição visual mais premium</h3>
+          <p>
+            Cortes, ritmo, elementos visuais e acabamento para deixar
+            seu conteúdo muito acima do comum.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="section dark-section" id="beneficios">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Benefícios</span>
+        <h2>Por que investir em uma boa edição?</h2>
+        <p>
+          A edição certa muda totalmente a forma como as pessoas enxergam seu conteúdo.
+        </p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card reveal">
+          <h3>Mais profissionalismo</h3>
+          <p>
+            Seu vídeo passa mais autoridade e mostra que sua imagem ou negócio
+            leva qualidade a sério.
+          </p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <h3>Mais atenção do público</h3>
+          <p>
+            Um vídeo bem editado prende mais o olhar e faz a pessoa perceber
+            mais valor no que está assistindo.
+          </p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <h3>Mais valor percebido</h3>
+          <p>
+            Quando seu conteúdo parece forte, sua marca também parece mais forte.
+          </p>
+        </div>
+
+        <div class="benefit-card reveal">
+          <h3>Mais presença nas redes</h3>
+          <p>
+            Vídeos melhores fazem seu perfil, sua página ou sua empresa
+            parecerem mais sérios e mais preparados.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section" id="processo">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Processo</span>
+        <h2>Como funciona o atendimento</h2>
+        <p>
+          Tudo de forma simples, rápida e direta no WhatsApp.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card reveal">
+          <span>01</span>
+          <h3>Você me chama</h3>
+          <p>
+            Me manda uma mensagem no WhatsApp explicando o que você precisa.
+          </p>
+        </div>
+
+        <div class="process-card reveal">
+          <span>02</span>
+          <h3>Eu entendo sua ideia</h3>
+          <p>
+            Analiso seu objetivo e vejo a melhor forma de editar seu vídeo.
+          </p>
+        </div>
+
+        <div class="process-card reveal">
+          <span>03</span>
+          <h3>Faço a edição</h3>
+          <p>
+            Trabalho no vídeo com foco em impacto visual e aparência profissional.
+          </p>
+        </div>
+
+        <div class="process-card reveal">
+          <span>04</span>
+          <h3>Entrego pronto</h3>
+          <p>
+            Você recebe o material pronto para usar da melhor forma possível.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section dark-section" id="sobre">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <div class="about-card">
+          <div class="about-circle"></div>
+          <h3>MARCOS EDITOR</h3>
+          <p>
+            Edição de vídeos com foco em presença visual, profissionalismo e impacto.
+          </p>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <span class="section-tag">Sobre mim</span>
+        <h2>Editor de vídeos focado em elevar o nível do seu conteúdo</h2>
+        <p>
+          Meu trabalho é pegar vídeos comuns e transformar em algo muito mais
+          profissional, mais forte visualmente e mais agradável de assistir.
+        </p>
+        <p>
+          Hoje, a forma como um vídeo é editado influencia diretamente na imagem
+          que as pessoas têm de você, da sua marca ou do seu negócio.
+        </p>
+        <p>
+          Por isso, meu foco não é só cortar vídeo. É entregar algo que passe
+          mais qualidade, mais valor e mais presença.
+        </p>
+
+        <button class="btn btn-primary about-btn" onclick="falarWhatsApp()">
+          Falar comigo agora
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Dúvidas</span>
+        <h2>Perguntas frequentes</h2>
+        <p>
+          Algumas respostas para deixar tudo mais claro.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>Que tipo de vídeo você edita?</summary>
+          <p>
+            Posso editar vídeos para Instagram, vídeos para negócios, conteúdos para criadores
+            e materiais que precisem de uma aparência mais profissional.
+          </p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Como faço para pedir orçamento?</summary>
+          <p>
+            É só clicar no botão do WhatsApp e me mandar uma mensagem explicando
+            o que você precisa.
+          </p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Você atende qualquer tipo de cliente?</summary>
+          <p>
+            Sim. Posso atender criadores, pequenos negócios, marcas e pessoas
+            que querem melhorar o nível dos seus vídeos.
+          </p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Preciso ter tudo pronto antes de te chamar?</summary>
+          <p>
+            Não. Você pode me chamar mesmo se ainda estiver organizando sua ideia.
+            A gente conversa e eu te direciono.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-section" id="contato">
+    <div class="cta-orb"></div>
+
+    <div class="container cta-content reveal">
+      <span class="section-tag">Contato</span>
+      <h2>Quer deixar seus vídeos com aparência profissional?</h2>
+      <p>
+        Me chama agora no WhatsApp e vamos conversar sobre a sua edição.
+      </p>
+
+      <button class="btn btn-primary" onclick="falarWhatsApp()">
+        Chamar no WhatsApp
+      </button>
+    </div>
+  </section>
+
+  <!-- WHATSAPP FLOAT -->
+  <button class="whatsapp-float" onclick="falarWhatsApp()" aria-label="Abrir WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 32 32" fill="currentColor">
+      <path d="M19.11 17.34c-.29-.14-1.7-.84-1.96-.93-.26-.1-.45-.14-.64.14-.19.29-.74.93-.91 1.13-.17.19-.34.22-.63.07-.29-.14-1.21-.45-2.31-1.44-.85-.76-1.42-1.7-1.59-1.99-.17-.29-.02-.44.13-.58.13-.13.29-.34.43-.5.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.14-.64-1.55-.88-2.13-.23-.55-.47-.48-.64-.49h-.55c-.19 0-.5.07-.76.36-.26.29-.99.96-.99 2.34s1.01 2.72 1.15 2.91c.14.19 1.97 3.01 4.77 4.22.67.29 1.2.46 1.61.59.68.22 1.29.19 1.77.12.54-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.33z"/>
+      <path d="M16.03 3.2c-7.05 0-12.77 5.72-12.77 12.77 0 2.25.58 4.45 1.69 6.39L3.2 28.8l6.62-1.72c1.88 1.03 4 1.57 6.21 1.57 7.05 0 12.77-5.72 12.77-12.77 0-7.05-5.72-12.68-12.77-12.68zm0 23.24c-1.99 0-3.94-.53-5.65-1.54l-.4-.24-3.93 1.02 1.05-3.83-.26-.39c-1.08-1.72-1.66-3.71-1.66-5.75 0-5.95 4.84-10.79 10.79-10.79s10.79 4.84 10.79 10.79-4.84 10.73-10.73 10.73z"/>
+    </svg>
+  </button>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#inicio" class="logo">MARCOS<span>EDITOR</span></a>
+      <p>© 2026 Marcos Editor. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
